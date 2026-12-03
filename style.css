@@ -1,0 +1,109 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header{
+    text-align: center;
+    background-color: orange;
+    color: white;
+    padding: 10px;
+}
+
+.smallHead{
+    background-color: orange;
+    color: white;
+    padding: 7px;
+    text-align: left;
+}
+#lefty{
+    float: left;
+}
+#righty {
+    float: right;
+}
+
+.hob{
+    width: 48%;
+    /* text-align: center; */
+    padding-top: 2px;
+    /* width: 32%; */
+    margin: 1%;
+    margin-top: 7%;
+}
+.hover{
+    padding-top: 10px;
+    /* width: 32%; */
+    margin: 5px 6px;
+    /* float: left; */
+    /* height: 55; */
+    /* text-align: center; */
+}
+#whitespace {
+    color: white;
+}
+
+#pic {
+    margin-left: 3%;
+    float: left;
+    width: 23%;
+}
+
+#side {
+    float: right;
+    width: 70%;
+    /* margin-bottom: 3%; */
+}
+
+#about {
+    margin-bottom: 10px;
+}
+
+#quote {
+    font-size: smaller;
+}
+
+h2 {
+    text-decoration: underline;
+}
+h1{
+    margin: 0;
+}
+body{
+    margin: 0;
+}
+nav{
+    text-align: center;
+    padding: 15px;
+}
+a{
+    background-color: green;
+    font-size: 20px;
+    border: 1px solid darkgreen;
+    padding: 5px;
+    border-radius: 5px;
+    color: black;
+}
+a:hover{
+    background-color: greenyellow;
+    color: black;
+    cursor: pointer;
+}
+div{
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid purple;
+    border-radius: 10px;
+    background-color: plum;
+    margin-bottom: 3%;
+}
+footer{
+    text-align: center;
+}
+th,td{
+    border: 1px solid black;
+    padding: 5px;
+}
+table{
+    border-collapse: collapse;
+}
